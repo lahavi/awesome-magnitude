@@ -1,0 +1,10 @@
+# Sites that block automated requests. Check these by hand.
+^https://(www\.)?bloomberg\.com/
+^https://(www\.)?x\.com/
+^https://(www\.)?twitter\.com/
+^https://(www\.)?npmjs\.com/
+^https://mp\.weixin\.qq\.com/
+^https://(www\.)?dataconomy\.com/
+^https://(www\.)?datacamp\.com/
+^https://(www\.)?scmp\.com/
+^https://wikidocs\.net/
