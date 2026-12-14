@@ -44,6 +44,7 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [Integrations](https://docs.magnitude.dev/integrations/overview) - Connecting Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, oh-my-pi, Cline, and other agents.
 - [API](https://docs.magnitude.dev/api/overview) - The local API and its endpoints.
 - [Network access](https://docs.magnitude.dev/api/network-access) - Exposing the API to other machines on your network.
+- [Windows and WSL](https://docs.magnitude.dev/api/windows-wsl) - Reaching the Windows app from agents inside WSL with mirrored or NAT networking.
 - [Configuration file](https://docs.magnitude.dev/reference/configuration-file) - Every setting in the configuration file.
 - [Troubleshooting](https://docs.magnitude.dev/troubleshooting) - Fixes for common install and runtime problems.
 - [FAQ](https://docs.magnitude.dev/faq) - Common questions, including what stays on your machine.
@@ -80,6 +81,8 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [Can Magnitude's 2x claim be reproduced?](https://aimanavo.com/c/murai72/a/hMT1BhZ8EuGFCA) - Which official figures are near 2x, the KV-cache mismatch, and how to reproduce them with llama-bench, in Japanese.
 - [How practical are models that don't fit in memory?](https://stamp.team/blog/magnitude-local-llm/) - Expert streaming, prefetch, and cache misses on a Mac, and how to measure your own workload, in Japanese.
 - [Magnitude promises to run 180B MoEs beyond VRAM](https://dev.to/mayconvm/magnitude-promete-rodar-moes-de-180b-alem-da-vram-2gl) - The cost of cache misses and the VRAM floor, in Portuguese.
+- [Expert streaming pull request](https://github.com/magnitudedev/magnitude/pull/240) - The merged design for the memory tiers and layer-major prefill, with streamed against resident speeds on M4 Pro, RTX 3090, and GB10.
+- [A 552B model on a 48 GB Mac is a guessing problem](https://dev.to/ianwieds/a-552b-model-on-a-48-gb-mac-isnt-a-memory-problem-its-a-guessing-problem-509n) - A reading of the source showing how speculative-decoding guesses drive expert prefetch, and why prefill is the catch for agents.
 
 ## Security and Privacy
 
