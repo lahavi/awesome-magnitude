@@ -56,6 +56,7 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [Magnitude cheatsheet](https://devhints.io/magnitude) - A command reference for the CLI.
 - [cn-deploy-magnitude](https://github.com/fisheeplife-beep/cn-deploy-magnitude) - A step-by-step deployment companion for Windows with pinned versions and checksum verification, in Chinese.
 - [Magnitude local LLM specs](https://wikidocs.net/blog/@bamtiuniverse/40252/) - Turns the vendor's speed figures into the wait per answer and lists the real requirements, in Korean.
+- [Magnitude install and RTX 3060 benchmarks](https://computingforgeeks.com/magnitude-inference-engine-install/) - CLI, Docker, and systemd setup with measured Qwen4 35B-A3B speeds and VRAM on a 12 GB card, plus a check of a reported performance issue.
 
 ## Benchmarks and Reviews
 
