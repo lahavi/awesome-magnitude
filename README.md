@@ -57,6 +57,7 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [cn-deploy-magnitude](https://github.com/fisheeplife-beep/cn-deploy-magnitude) - A step-by-step deployment companion for Windows with pinned versions and checksum verification, in Chinese.
 - [Magnitude local LLM specs](https://wikidocs.net/blog/@bamtiuniverse/40252/) - Turns the vendor's speed figures into the wait per answer and lists the real requirements, in Korean.
 - [Magnitude install and RTX 3060 benchmarks](https://computingforgeeks.com/magnitude-inference-engine-install/) - CLI, Docker, and systemd setup with measured Qwen4 35B-A3B speeds and VRAM on a 12 GB card, plus a check of a reported performance issue.
+- [Run a 35B local model on laptop-sized memory](https://travis.media/blog/run-35b-local-model-laptop-magnitude/) - Memory limits, model loading, and an isolated Claude Code setup on an RTX 3080, with speeds under an 8 GB VRAM cap and a coding task compared with Claude Sonnet.
 
 ## Benchmarks and Reviews
 
@@ -72,6 +73,9 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [Qwen3.8 Flash Next on one DGX Spark](https://github.com/outsmartchad/qwen38-flash-next-single-dgx-spark-magnitude) - The same format for Qwen3.8 Flash Next.
 - [local-llm-bench](https://github.com/igrbtn/local-llm-bench) - A reproducible multi-engine suite with M5 Pro results for Magnitude streaming experts from SSD.
 - [m5-ultra-512-benchmarks](https://github.com/LazyLocalLLM/m5-ultra-512-benchmarks) - Raw benchmark rows from a 512 GB Mac Studio M5 Ultra across several engines.
+- [Magnitude reads faster, Strata writes faster](https://www.williamsoutherland.com/tech/magnitude-reads-faster-strata-writes-faster/) - Qwen4 35B-A3B on a 12 GB RTX 3060 at three prompt lengths, with each engine's own weights and with the same file.
+- [Magnitude and llama.cpp on four CPU cores](https://zenn.dev/matsushima_a/articles/day-071-magnitude-llamacpp-cpu-benchmark) - A source build tested without a GPU, showing how mismatched methods reverse the result and which Llama GGUFs failed to load, in Japanese.
+- [Magnitude vs Ollama on a 24 GB Mac mini](https://agentinfraguide.com/benchmarks/magnitude-vs-ollama-mac-mini) - Warm response, first load, and reload with the same Gemma 4 12B file on an M4 Pro, with downloadable raw timings.
 
 ## Deep Dives
 
@@ -96,6 +100,7 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [This open-source engine claims 2x faster than llama.cpp](https://www.youtube.com/watch?v=90itFOj7jfo) - Better Stack explains per-device tuning, then races it against llama.cpp on Apple Silicon.
 - [Forget Ollama, use Magnitude for local AI](https://www.youtube.com/watch?v=499fq5Ebybs) - Shows how the speedup shrinks on a 64K prompt end to end.
 - [Magnitude's free AI engine, with one big catch](https://www.youtube.com/watch?v=VUNP48Php4c) - Explains the kernels, separates vendor figures from tests, and covers routing coding agents through it.
+- [Magnitude vs Ollama, the fair test](https://www.youtube.com/watch?v=XdWShl4gXoY) - Local Bench Lab reruns the vendor's 11-model DGX Spark comparison on version 0.2.15, adding everyday prompts and answer quality.
 
 ## News and Discussion
 
@@ -116,6 +121,8 @@ This list is community-maintained and not affiliated with magnitudedev. It does 
 - [Unraid template](https://github.com/0x1917/unraid-templates/blob/master/templates/my-magnitude.xml) - An Unraid Community Apps template for the official image, with notes for NVIDIA, AMD, Intel, and CPU-only setups.
 - [magnitude (akio-outori)](https://github.com/akio-outori/magnitude) - A Strix Halo port for Vulkan, with benchmarks against stock Magnitude.
 - [magnitude-apu](https://github.com/tang30000/magnitude-apu) - Adds a KV-cache mode that keeps hot windows on the GPU and stores the middle of long contexts as INT4 in host RAM.
+- [tsunami](https://github.com/lucasgelfond/tsunami) - WebGPU, WebNN, and iOS/Core ML backends built on Magnitude's runtime, including draft models on the Apple Neural Engine.
+- [omarchy-local-llm](https://github.com/osszoi/omarchy-local-llm) - An Omarchy bar widget that finds, downloads, configures, and runs models on Magnitude or Basalt.
 
 ## Related Lists
 
